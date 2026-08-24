@@ -20,5 +20,7 @@ func (b *NonceBook) CheckAndRemember(token string) bool {
 	if _, ok := b.seen[token]; ok {
 		return false
 	}
+	// 首见落账：只 Check 不 Remember 会让重放的同一 strand_token 再次过闸。
+	b.seen[token] = struct{}{}
 	return true
 }

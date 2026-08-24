@@ -1,0 +1,12 @@
+﻿{
+    "tag":  "main",
+    "session_id":  "5d403385-a944-4dfc-8688-d2cf14d17e7a",
+    "jsonl":  "C:\\Users\\lacsa\\.claude\\projects\\D--go-data-claude-run-bug640-castline05-main\\5d403385-a944-4dfc-8688-d2cf14d17e7a.jsonl",
+    "exit_code":  {
+                      "value":  0,
+                      "PSComputerName":  "localhost",
+                      "RunspaceId":  "f1ffd0ba-99fe-456f-b1bd-39adca4a0776",
+                      "PSShowComputerName":  false
+                  },
+    "out":  "D:\\go-data-claude-run\\bug640-castline05-main\\_claude_main.out.txt"
+}
